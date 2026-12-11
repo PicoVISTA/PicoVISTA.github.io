@@ -165,8 +165,7 @@ export default function Home() {
             Robust robot manipulation without paying the full foundation-model
             cost at every control step.
           </p>
-          <p className="venue">Anonymous submission · ACM MobiCom 2027</p>
-          <p className="review-note">Author identities are withheld for double-blind review.</p>
+          <p className="venue">Anonymous submission · ACM MobiSys 2027</p>
           <div className="action-row">
             <a className="button button-primary" href="/paper.pdf" target="_blank" rel="noreferrer">
               <FileText size={17} /> Paper <ExternalLink size={14} />

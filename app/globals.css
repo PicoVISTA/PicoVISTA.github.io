@@ -109,7 +109,6 @@ body::before {
 .hero h1 em { color: var(--signal); font-style: normal; }
 .dek { max-width: 640px; margin: 32px 0 18px; color: #d2dad4; font-size: clamp(19px, 1.8vw, 27px); line-height: 1.45; }
 .venue { margin: 0; color: #d7ded9; font-family: var(--font-geist-mono), monospace; font-size: 12px; }
-.review-note { margin: 8px 0 0; color: #6f7e75; font-size: 12px; }
 .action-row { display: flex; gap: 12px; margin-top: 34px; }
 .button { display: inline-flex; height: 46px; align-items: center; gap: 9px; padding: 0 18px; border: 1px solid var(--line); border-radius: 9px; font-size: 14px; font-weight: 650; transition: 160ms ease; }
 .button-primary { border-color: var(--signal); background: var(--signal); color: var(--ink); }
